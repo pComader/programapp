@@ -2,7 +2,7 @@
 // «Primero la copia» (web 20): la app se abre al instante desde el móvil, también sin conexión, y se
 // actualiza por detrás. Cuando se publica una versión nueva (VERSION cambia), el nuevo service worker
 // la descarga entera y la app se recarga sola una vez. La programación se pide siempre al servidor.
-var VERSION = 'pa-v34';
+var VERSION = 'pa-v35';
 var ARCHIVOS = ['./', 'index.html', 'styles.css', 'app.js', 'config.js', 'manifest.webmanifest', 'icon.svg', 'icon-192.png', 'icon-512.png'];
 // Fuentes alojadas en local: si todavía no se han subido (404) no se rompe la instalación
 var FUENTES = ['fonts.css', 'fonts/BigShouldersDisplay-600.woff2', 'fonts/BigShouldersDisplay-800.woff2', 'fonts/BarlowSemiCondensed-500.woff2', 'fonts/BarlowSemiCondensed-600.woff2', 'fonts/BarlowSemiCondensed-700.woff2', 'fonts/Barlow-400.woff2', 'fonts/Barlow-500.woff2', 'fonts/Barlow-600.woff2'];
